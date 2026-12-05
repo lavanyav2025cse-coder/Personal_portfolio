@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavanya V | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">PORTFOLIO<span></span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#internships">Internships</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="home section">
+            <div class="home-content">
+                <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hi, I'm <span>Lavanya V</span></h1>
+
+                <h2>Aspiring Software Developer</h2>
+
+                <p class="home-description">
+                    A Computer Science Engineering student passionate about
+                    technology, software development and creating meaningful
+                    digital experiences.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Projects</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/lavanya-v-ab57903a9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/lavanyav2025cse-coder" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about">
+            <div class="section-heading">
+                <p>GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-card">
+                <h3>Computer Science Engineering Student</h3>
+
+                <p>
+                    I am a second-year Computer Science Engineering student
+                    interested in software development and emerging technologies.
+                    I enjoy learning programming concepts and applying them
+                    through practical projects.
+                </p>
+
+                <p>
+                    I have experience working with Python, Java and SQL.
+                    Currently, I am exploring HTML, CSS and JavaScript to
+                    strengthen my knowledge of Web Development.
+                </p>
+
+                <p>
+                    I believe in continuous learning, improving my
+                    problem-solving abilities and building projects that
+                    provide practical solutions.
+                </p>
+
+                <div class="about-details">
+                    <div>
+                        <strong>Education</strong>
+                        <span>B.E. Computer Science Engineering</span>
+                    </div>
+
+                    <div>
+                        <strong>Interests</strong>
+                        <span>Web Development & App Development</span>
+                    </div>
+
+                    <div>
+                        <strong>Goal</strong>
+                        <span>Software Development Career</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section skills">
+            <div class="section-heading">
+                <p>WHAT I KNOW</p>
+                <h2>Technical <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <div class="skill-icon">Py</div>
+                    <h3>Python</h3>
+                    <p>Programming fundamentals and packages</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">J</div>
+                    <h3>Java</h3>
+                    <p>Core Java and Object-Oriented Programming</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">SQL</div>
+                    <h3>SQL</h3>
+                    <p>Database fundamentals and queries</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">H</div>
+                    <h3>HTML</h3>
+                    <p>Learning web page structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">C</div>
+                    <h3>Basic CSS</h3>
+                    <p>Learning styling and responsive layouts</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">JS</div>
+                    <h3>Basic JavaScript</h3>
+                    <p>Learning interactive web development</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section projects">
+            <div class="section-heading">
+                <p>MY WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
+
+            <div class="projects-container">
+
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <h3>BookGrid</h3>
+                    <p class="project-type">Library Management System</p>
+                    <p>
+                        A Java-based library management application
+                        designed to manage books, members and book
+                        issue and return operations using a database.
+                    </p>
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>MySQL</span>
+                        <span>OOP</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <h3>College FAQ Chatbot</h3>
+                    <p class="project-type">Web Application</p>
+                    <p>
+                        A chatbot application designed to help students
+                        access college-related information and answers
+                        to frequently asked questions.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <h3>VoiceUp - Speaking Practice Platform</h3>
+                    <p class="project-type">Web Application</p>
+                    <p>
+                        An interactive speaking practice platform featuring role-play,
+        daily challenges, speech scoring, pronunciation feedback,
+        and reward-based learning.
+                    </p>
+                    <div class="tags">
+                        <span>Figma make</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTERNSHIPS SECTION -->
+        
+        
+<!-- INTERNSHIPS SECTION -->
+<section id="internships" class="section internships">
+    <div class="section-heading">
+        <p>MY EXPERIENCE</p>
+        <h2>Internships & <span>Learning</span></h2>
+    </div>
+
+    <div class="internship-card">
+        <div class="internship-header">
+            <h3>Cloud Computing Intern</h3>
+            <span class="status-badge">Ongoing</span>
+        </div>
+        <p>CodeAlpha</p>
+        <p>
+            A virtual internship focused on gaining hands-on experience
+            in Cloud Computing through practical assignments and projects,
+            strengthening technical skills and exploring cloud technologies.
+        </p>
+        <span class="experience-label">Virtual Internship</span>
+    </div>
+
+    <div class="internship-card">
+        <div class="internship-header">
+            <h3>Full Stack Development Intern</h3>
+            <span class="status-badge">Ongoing</span>
+        </div>
+        <p>Thiranex</p>
+        <p>
+            Currently improving full-stack development skills through
+            practical learning, assignments, and hands-on project work.
+        </p>
+        <span class="experience-label">Virtual Internship</span>
+    </div>
+
+    <div class="internship-card">
+        <h3>Blockchain Innovation Club</h3>
+        <h4>Technical Associate</h4>
+        <p>
+            Involved in technical activities and learning opportunities
+            related to blockchain technology and innovation.
+        </p>
+        <span class="experience-label">Club Experience</span>
+    </div>
+</section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact">
+            <div class="section-heading">
+                <p>LET'S CONNECT</p>
+                <h2>Contact <span>Me</span></h2>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Work Together!</h3>
+                    <p>
+                        Have a project idea or an opportunity?
+                        Feel free to reach out. I'd love to connect!
+                    </p>
+
+                    <p class="contact-detail">Email: lavanya.v.2025.cse@rajalakshmi.edu.in</p>
+                    <p class="contact-detail">
+    LinkedIn: <a href="https://www.linkedin.com/in/lavanya-v-ab57903a9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">Visit my LinkedIn</a></p>
+                </div>
+<form id="contact-form" action="/contact" method="POST">
+    <input type="text" name="name" id="name" placeholder="Your Name" required>
+
+    <input type="email" name="email" id="email" placeholder="Your Email" required>
+
+    <textarea name="message" id="message" placeholder="Your Message" rows="5" required></textarea>
+
+    <button type="submit" class="btn primary-btn">Send Message</button>
+</form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Lavanya V. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
